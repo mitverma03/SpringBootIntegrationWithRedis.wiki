@@ -1,0 +1,7 @@
+Welcome to the SpringBootIntegrationWithRedis wiki!
+
+Simple Rest API, implemented two endpoints
+1. /employee/{emppid}
+    Get Method : to get employee by id and caching data at service layer
+2. /refresh
+    Get Method : clear Redis Cache by calling method flushAll
