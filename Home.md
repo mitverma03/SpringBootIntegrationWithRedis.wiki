@@ -5,3 +5,5 @@ Simple Rest API, implemented two endpoints
     Get Method : to get employee by id and caching data at service layer
 2. /refresh
     Get Method : clear Redis Cache by calling method flushAll
+
+Also Added Cron expression to schedule refresh redis cache everyday.
